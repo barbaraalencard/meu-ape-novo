@@ -10,18 +10,20 @@
 .workspace{display:grid;grid-template-columns:255px minmax(0,1fr);gap:27px;margin-top:30px}.sidebar{align-self:start;position:sticky;top:18px}.side-heading{font-size:14px;color:var(--muted);font-weight:650;margin:0 0 12px 12px}.nav{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:7px}.nav button{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;padding:12px 10px;border-radius:10px;text-align:left;line-height:1.35;font-size:14px}.nav button.active{background:var(--green-light);color:var(--green);font-weight:700}.nav button:hover{background:#f1eee6}.nav .emoji{font-size:18px;width:25px;text-align:center}.nav .count{margin-left:auto;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}.side-note{padding:13px 12px;color:var(--muted);font-size:13px}.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:19px}.search{flex:1;min-width:170px;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 13px;color:var(--ink)}.filter{display:flex;border:1px solid var(--line);background:var(--paper);padding:3px;border-radius:10px}.filter button{background:none;border:0;padding:8px 11px;font-size:14px;border-radius:7px;color:var(--muted)}.filter button.active{background:var(--green-light);color:var(--green);font-weight:650}.rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;align-items:start}.room{background:var(--paper);border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:var(--shadow)}.room-head{padding:18px 17px 15px;border-bottom:1px solid var(--line)}.room-title{display:flex;align-items:center;gap:10px}.room-icon{font-size:21px;background:#f0eadc;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;flex-shrink:0}.room h2{font:500 23px/1.1 Georgia,serif;margin:0}.room .sub{font-size:13px;color:var(--muted);margin-top:3px}.room-head .track{margin-top:13px;height:5px}.items{list-style:none;padding:0;margin:0}.item{padding:11px 12px 11px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid #f0ece3;min-height:48px}.item label{display:flex;gap:11px;align-items:center;flex:1;min-width:0;cursor:pointer;font-size:14px;line-height:1.4}.item label span{overflow-wrap:anywhere}.item input{appearance:none;width:20px;height:20px;border:1.5px solid #b8b8ad;background:transparent;border-radius:6px;flex-shrink:0;margin:0;display:grid;place-items:center}.item input:checked{background:var(--green);border-color:var(--green)}.item input:checked:after{content:"✓";font-size:14px;color:white;font-weight:800}.item.done label span{color:#88877c;text-decoration:line-through}.action{border:none;background:none;border-radius:7px;min-width:30px;height:32px;color:#8d8a81;padding:0;display:grid;place-items:center;font-size:18px}.action:hover{color:var(--wine);background:#f2e8e9}.actions{display:flex;gap:1px}.add{padding:12px 14px 14px;display:flex;gap:7px}.add input{width:100%;min-width:0;border:1px solid var(--line);border-radius:9px;padding:10px 11px;background:#fcfbf7;font-size:14px}.add button{width:42px;height:42px;border:0;border-radius:9px;background:var(--green);color:white;font-size:23px;flex-shrink:0}.empty{padding:18px;color:var(--muted);font-size:14px}.wide{grid-template-columns:minmax(0,1fr)}.wide .room{max-width:750px}.footer{padding-top:26px;color:var(--muted);font-size:13px;text-align:center}.footer button{border:0;background:none;color:var(--green);text-decoration:underline;padding:5px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#343a32;color:white;padding:12px 18px;border-radius:10px;box-shadow:0 5px 20px #0002;z-index:5;font-size:14px;max-width:90%;display:none}.toast.show{display:block}dialog{border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);padding:24px;width:min(92%,420px);box-shadow:0 15px 80px #0002}dialog::backdrop{background:#342a264d}dialog h2{font-family:Georgia,serif;margin:0 0 15px;font-weight:500}dialog input{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px;margin:3px 0 18px}.dialog-actions{display:flex;justify-content:flex-end;gap:8px}.dialog-actions button{border:1px solid var(--line);border-radius:9px;padding:9px 15px;background:transparent}.dialog-actions .primary{background:var(--green);color:#fff;border-color:var(--green)}
 @media(max-width:900px){.shell{padding:0 20px 30px}.workspace{grid-template-columns:210px minmax(0,1fr);gap:18px}.rooms{grid-template-columns:1fr}.room h2{font-size:22px}}
 @media(max-width:650px){.shell{padding:0 15px 26px}.top{padding:16px 0}.hero{padding:25px 0 20px}.hero .date{display:none}.hero h1{letter-spacing:-1.5px}.summary{grid-template-columns:1fr 1fr;gap:16px;padding:17px}.summary .overall{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--line);padding:0 0 15px}.metric strong{font-size:30px}.workspace{grid-template-columns:1fr;gap:17px;margin-top:22px}.sidebar{position:static}.side-heading{margin-left:0}.nav{display:flex;overflow:auto;gap:5px;padding:6px;scrollbar-width:thin}.nav button{width:auto;flex-shrink:0;padding:9px 10px;white-space:nowrap}.nav .count{display:none}.nav .emoji{width:auto}.side-note{display:none}.tools{margin-bottom:14px;gap:8px}.search{width:100%;flex-basis:100%}.filter{width:100%}.filter button{flex:1}.room-head{padding:16px}.rooms{gap:14px}.item label{font-size:15px}.add input{font-size:16px}.item{min-height:52px}.action{min-width:32px}.footer{padding-top:19px}}
+
+[hidden]{display:none!important}.cloud{margin:0 0 18px;padding:14px 18px;background:#fffdfa;border:1px solid var(--line);border-radius:13px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.cloud-info{flex:1;min-width:160px}.cloud-info strong{font-weight:650;font-size:14px}.cloud-info p{margin:3px 0 0;font-size:13px;color:var(--muted)}.cloud-info p[data-kind="ok"]{color:var(--green)}.cloud-info p[data-kind="warn"]{color:var(--wine)}.cloud button{border:1px solid var(--line);background:var(--paper);border-radius:9px;padding:9px 13px;font-size:13px;font-weight:650}.cloud #cloud-login{background:var(--green);color:#fff;border-color:var(--green)}.cloud-account{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.cloud-account #cloud-who{font-size:13px;color:var(--muted);overflow-wrap:anywhere;max-width:100%}.cloud-dialog p{color:var(--muted);font-size:14px}.cloud-dialog #cloud-message{min-height:20px}.cloud-dialog .dialog-actions{flex-wrap:wrap}@media(max-width:650px){.cloud{padding:13px;gap:9px}.cloud-account{width:100%}.cloud-account #cloud-who{flex-basis:100%}}
 </style>
 </head>
 <body>
 <div class="shell">
 <header class="top"><div class="brand"><span class="brand-mark" aria-hidden="true">⌂</span> Meu apê novo</div><div class="save" id="save"><b></b> Salvo neste dispositivo</div></header>
 <section class="hero"><div><h1>Meu apê novo<span style="color:#a88063">.</span></h1><p>Organize as compras e prepare cada cantinho da sua casa.</p></div><div class="date">Checklist da mudança</div></section>
-<section class="summary" aria-label="Resumo"><div class="overall"><div class="progress-head"><span class="summary-label">Progresso geral</span><strong class="percentage" id="pct">0%</strong></div><div class="track" role="progressbar" id="progress" aria-label="Progresso geral" aria-valuemin="0" aria-valuemax="100"><div class="fill" id="fill"></div></div></div><div class="metric"><strong id="completed">0</strong><span class="summary-label">Itens que já tenho</span></div><div class="metric pending"><strong id="pending">0</strong><span class="summary-label">Itens que faltam</span></div></section>
+<section class="cloud" aria-label="Sincronização entre dispositivos"><div class="cloud-info"><strong>☁️ Sincronização na nuvem</strong><p id="cloud-status" role="status">Verificando conexão…</p></div><button type="button" id="cloud-login">Entrar com e-mail</button><div class="cloud-account" id="cloud-account" hidden><span id="cloud-who"></span><button type="button" id="cloud-now">Sincronizar agora</button><button type="button" id="cloud-out">Sair</button></div></section><section class="summary" aria-label="Resumo"><div class="overall"><div class="progress-head"><span class="summary-label">Progresso geral</span><strong class="percentage" id="pct">0%</strong></div><div class="track" role="progressbar" id="progress" aria-label="Progresso geral" aria-valuemin="0" aria-valuemax="100"><div class="fill" id="fill"></div></div></div><div class="metric"><strong id="completed">0</strong><span class="summary-label">Itens que já tenho</span></div><div class="metric pending"><strong id="pending">0</strong><span class="summary-label">Itens que faltam</span></div></section>
 <div class="workspace"><aside class="sidebar"><h2 class="side-heading">Cômodos e categorias</h2><nav class="nav" id="nav" aria-label="Categorias"></nav><div class="side-note">Marque o que já tem e adicione novas compras conforme precisar.</div></aside><main><div class="tools"><input id="search" class="search" type="search" placeholder="Buscar um item…" aria-label="Buscar item"><div class="filter" aria-label="Filtrar itens"><button data-filter="all" class="active">Todos</button><button data-filter="pending">Faltam</button><button data-filter="done">Já tenho</button></div></div><div id="rooms" class="rooms"></div></main></div>
 <footer class="footer">As alterações ficam salvas neste navegador. <button id="export">Exportar backup</button> · <button id="import">Importar backup</button><input id="file" type="file" accept=".json,application/json" hidden></footer>
 </div><div id="toast" class="toast" role="status"></div>
 <dialog id="edit-dialog"><form id="edit-form"><h2>Editar item</h2><label for="edit-name">Nome do item</label><input id="edit-name" required maxlength="150"><div class="dialog-actions"><button type="button" id="cancel-edit">Cancelar</button><button class="primary" type="submit">Salvar</button></div></form></dialog>
-<script>
+<dialog id="cloud-dialog" class="cloud-dialog"><form id="cloud-form"><h2>Entre para sincronizar</h2><p>Use o mesmo e-mail em todos os dispositivos. Você receberá um link de acesso, sem precisar criar uma senha.</p><label for="cloud-email">E-mail</label><input id="cloud-email" type="email" autocomplete="email" placeholder="seu@email.com" required><p id="cloud-message" role="status"></p><div class="dialog-actions"><button type="button" id="cloud-close">Cancelar</button><button class="primary" id="cloud-send" type="submit">Enviar link de acesso</button></div></form></dialog><script>
 const initial=[
 ["Cozinha","🍳",["Escorredor de louças","Organizador de talheres para gaveta","Potes herméticos para mantimentos","Potes para guardar sobras de comida","Organizador de temperos","Lixeira com tampa","Porta-detergente e esponja","Panos de prato novos","Descanso de panela","Luvas térmicas","Jarra de água","Copos e taças","Abridor de latas e garrafas","Tábuas de corte"],[0,1,2,3,4,5,6,7,8,9,10,11,12,13]],
 ["Sala de estar e jantar","🛋️",["Cortinas","Tapete de pelo baixo e fácil de limpar","Almofadas e capas","Manta para sofá","Luminária de luz quente","Organizador de cabos da televisão","Jogos americanos","Porta-copos","Protetores de feltro para os pés dos móveis","Centro de mesa"],[4,7,8,9]],
@@ -67,6 +69,127 @@ document.getElementById("export").onclick=()=>{const a=el("a");a.href=URL.create
 document.getElementById("import").onclick=()=>document.getElementById("file").click();
 document.getElementById("file").onchange=async e=>{const file=e.target.files[0];if(!file)return;try{const next=JSON.parse(await file.text());if(!valid(next))throw Error();if(confirm("Substituir o checklist atual pelo backup?")){data=next;save();render();notify("Backup importado")}}catch(err){notify("Arquivo de backup inválido")}e.target.value=""};
 setFilter("all");render();save();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js" integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p" crossorigin="anonymous"></script>
+<script>
+(()=>{
+const SB_URL="https://gssyfmpjfygqwulotvvp.supabase.co";
+const SB_KEY="sb_publishable_GFO6g7sgnfTAqyG3l3TPEA_hsdR17b7";
+const REDIRECT="https://barbaraalencard.github.io/meu-ape-novo/";
+const status=document.getElementById("cloud-status"), login=document.getElementById("cloud-login"), account=document.getElementById("cloud-account"), who=document.getElementById("cloud-who"), dialog=document.getElementById("cloud-dialog"), form=document.getElementById("cloud-form"), message=document.getElementById("cloud-message"), send=document.getElementById("cloud-send");
+let user=null,baseline=null,busy=false,queued=false,epoch=0,timer,initializing=true,storageOk=true;
+const copy=x=>JSON.parse(JSON.stringify(x));
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+const cacheKey=id=>KEY+":account:"+id;
+const read=k=>{try{return JSON.parse(localStorage.getItem(k));}catch(e){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));storageOk=true;return true}catch(e){storageOk=false;return false}};
+const setStatus=(msg,kind="")=>{status.textContent=msg;status.dataset.kind=kind};
+const guest=()=>{let g=read(KEY);return valid(g)?g:fresh()};
+const clean=()=>{return !user||baseline!==null&&same(data,baseline)};
+function cache(){if(user){put(cacheKey(user.id),{data:copy(data),baseline:baseline?copy(baseline):null});document.getElementById("save").textContent=storageOk?"Salvo neste dispositivo":"Não foi possível salvar neste dispositivo"}}
+function merge(base,local,remote){
+ return remote.map((r,i)=>{
+  const b=new Map(base[i].items.map(x=>[x.id,x])),l=new Map(local[i].items.map(x=>[x.id,x])),rr=new Map(r.items.map(x=>[x.id,x]));
+  const ids=[...new Set([...r.items.map(x=>x.id),...local[i].items.map(x=>x.id)])];
+  const items=[];
+  for(const id of ids){
+   const before=b.get(id),left=l.get(id),right=rr.get(id);
+   if(!before){if(left&&right)items.push({...right,...left});else if(left||right)items.push(copy(left||right));continue}
+   if(!left)continue; // explicit local deletion
+   if(!right){if(left.name!==before.name||left.done!==before.done)items.push(copy(left));continue}
+   items.push({id,name:left.name!==before.name?left.name:right.name,done:left.done!==before.done?left.done:right.done});
+  }
+  return {...r,items};
+ });
+}
+const oldSave=save;
+save=()=>{if(!user){oldSave();return}cache();setStatus("Alterações aguardando sincronização");clearTimeout(timer);timer=setTimeout(sync,350)};
+if(!window.supabase){setStatus("Sincronização indisponível; seus itens continuam neste navegador.","warn");login.disabled=true;return}
+const client=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"implicit",storageKey:"meu-ape-novo-auth-v1"}});
+async function sync(){
+ if(!user)return false;
+ if(busy){queued=true;return false}
+ busy=true;queued=false;
+ const id=user.id,tag=epoch;
+ const current=()=>user?.id===id&&epoch===tag;
+ setStatus("Sincronizando…");
+ try{
+  for(let attempt=0;attempt<4;attempt++){
+   if(!current())return false;
+   const {data:row,error:readError}=await client.from("checklists").select("snapshot,revision").eq("user_id",id).maybeSingle();
+   if(readError)throw readError;
+   if(!current())return false;
+   let local=copy(data), cloud=row?.snapshot;
+   if(row&&!valid(cloud))throw new Error("Checklist na nuvem inválido");
+   let next=row?merge(baseline||fresh(),local,cloud):local;
+   if(row&&same(next,cloud)){
+    baseline=copy(cloud);if(!same(data,next)){data=next;render()}cache();setStatus("Sincronizado na nuvem ✓","ok");return true;
+   }
+   let result;
+   if(row){
+    result=await client.from("checklists").update({snapshot:next,revision:Number(row.revision)+1,updated_at:new Date().toISOString()}).eq("user_id",id).eq("revision",row.revision).select("snapshot,revision").maybeSingle();
+   }else{
+    result=await client.from("checklists").insert({user_id:id,snapshot:next}).select("snapshot,revision").single();
+   }
+   if(!current())return false;
+   if(result.error){if(result.error.code==="23505")continue;throw result.error}
+   if(!result.data)continue;
+   let saved=result.data.snapshot;
+   const merged=merge(local,data,saved);
+   baseline=copy(saved);if(!same(data,merged)){data=merged;render()}cache();
+   if(clean()){setStatus("Sincronizado na nuvem ✓","ok");return true}
+  }
+  setStatus("Novas alterações aguardando sincronização","warn");queued=true;return false;
+ }catch(e){
+  if(current())setStatus("Sem sincronização agora. Alterações salvas localmente; tente novamente.","warn");
+  return false;
+ }finally{
+  busy=false;
+  if(queued&&user){queued=false;clearTimeout(timer);timer=setTimeout(sync,750)}
+ }
+}
+function applySession(session){
+ const next=session?.user||null;
+ if(next?.id===user?.id){if(!next&&initializing){initializing=false;setStatus("Entre com seu e-mail para sincronizar.");}return}
+ initializing=false;epoch++;clearTimeout(timer);
+ user=next;baseline=null;
+ if(user){
+  const cached=read(cacheKey(user.id));data=valid(cached?.data)?cached.data:guest();
+  baseline=valid(cached?.baseline)?cached.baseline:null;
+  login.hidden=true;account.hidden=false;who.textContent=user.email||"Conta conectada";cache();render();if(dialog.open)dialog.close();setStatus("Carregando checklist da nuvem…");setTimeout(sync,0);
+ }else{
+  data=guest();login.hidden=false;account.hidden=true;who.textContent="";render();document.getElementById("save").innerHTML="<b></b> Salvo neste dispositivo";setStatus("Entre com seu e-mail para sincronizar.");
+ }
+}
+client.auth.onAuthStateChange((_event,session)=>{setTimeout(()=>applySession(session),0)});
+client.auth.getSession().then(({data:{session},error})=>{if(!error)applySession(session);else setStatus("Não foi possível verificar a sessão.","warn")}).catch(()=>setStatus("Não foi possível conectar à nuvem.","warn"));
+login.onclick=()=>{message.textContent="";dialog.showModal();document.getElementById("cloud-email").focus()};
+document.getElementById("cloud-close").onclick=()=>dialog.close();
+form.onsubmit=async e=>{
+ e.preventDefault();const email=document.getElementById("cloud-email").value.trim();if(!email)return;
+ send.disabled=true;message.textContent="Enviando link…";
+ try{
+  const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:REDIRECT,shouldCreateUser:true}});
+  if(error)throw error;
+  message.textContent="Link enviado! Abra seu e-mail e toque no link para entrar. Se não encontrar, confira o spam.";
+ }catch(e){message.textContent="Não foi possível enviar o link. Confira o endereço e tente novamente em alguns minutos."}finally{send.disabled=false}
+};
+document.getElementById("cloud-now").onclick=()=>sync();
+document.getElementById("cloud-out").onclick=async()=>{
+ if(!user)return;const id=user.id;
+ if(busy){setStatus("Aguarde a sincronização terminar antes de sair.","warn");return}
+ if(!clean()&&!(await sync())){notify("Não foi possível sincronizar. Tente novamente antes de sair.");return}
+ const {error}=await client.auth.signOut({scope:"local"});
+ if(error){notify("Não foi possível sair. Tente novamente.");return}
+ try{localStorage.removeItem(cacheKey(id))}catch(e){}
+ applySession(null);
+};
+window.addEventListener("online",()=>sync());window.addEventListener("focus",()=>{if(user)sync()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&user)sync()});
+window.addEventListener("storage",event=>{if(user&&event.key===cacheKey(user.id)&&event.newValue){let rec=read(event.key);if(valid(rec?.data)&&valid(rec?.baseline)&&clean()){data=rec.data;baseline=rec.baseline;render();setTimeout(sync,100)}}});
+setInterval(()=>{if(user&&!document.hidden)sync()},15000);
+})();
+
 </script>
 </body>
 </html>
