@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8f6f0"><meta name="description" content="Organize sua mudança e suas compras, cômodo por cômodo.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#f8f6f0"><meta name="description" content="Organize sua mudança e suas compras, cômodo por cômodo.">
 <title>Meu apê novo</title>
 <style>
 :root{--bg:#f8f6f0;--paper:#fffdfa;--ink:#302f2a;--muted:#77766e;--line:#e6e1d6;--green:#3c6450;--green-light:#e9f0e6;--wine:#743c4b;--shadow:0 6px 25px #423d2b08}
@@ -12,18 +12,23 @@
 @media(max-width:650px){.shell{padding:0 15px 26px}.top{padding:16px 0}.hero{padding:25px 0 20px}.hero .date{display:none}.hero h1{letter-spacing:-1.5px}.summary{grid-template-columns:1fr 1fr;gap:16px;padding:17px}.summary .overall{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--line);padding:0 0 15px}.metric strong{font-size:30px}.workspace{grid-template-columns:1fr;gap:17px;margin-top:22px}.sidebar{position:static}.side-heading{margin-left:0}.nav{display:flex;overflow:auto;gap:5px;padding:6px;scrollbar-width:thin}.nav button{width:auto;flex-shrink:0;padding:9px 10px;white-space:nowrap}.nav .count{display:none}.nav .emoji{width:auto}.side-note{display:none}.tools{margin-bottom:14px;gap:8px}.search{width:100%;flex-basis:100%}.filter{width:100%}.filter button{flex:1}.room-head{padding:16px}.rooms{gap:14px}.item label{font-size:15px}.add input{font-size:16px}.item{min-height:52px}.action{min-width:32px}.footer{padding-top:19px}}
 
 [hidden]{display:none!important}.cloud{margin:0 0 18px;padding:14px 18px;background:#fffdfa;border:1px solid var(--line);border-radius:13px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.cloud-info{flex:1;min-width:160px}.cloud-info strong{font-weight:650;font-size:14px}.cloud-info p{margin:3px 0 0;font-size:13px;color:var(--muted)}.cloud-info p[data-kind="ok"]{color:var(--green)}.cloud-info p[data-kind="warn"]{color:var(--wine)}.cloud button{border:1px solid var(--line);background:var(--paper);border-radius:9px;padding:9px 13px;font-size:13px;font-weight:650}.cloud #cloud-login{background:var(--green);color:#fff;border-color:var(--green)}.cloud-account{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.cloud-account #cloud-who{font-size:13px;color:var(--muted);overflow-wrap:anywhere;max-width:100%}.cloud-dialog p{color:var(--muted);font-size:14px}.cloud-dialog #cloud-message{min-height:20px}.cloud-dialog .dialog-actions{flex-wrap:wrap}@media(max-width:650px){.cloud{padding:13px;gap:9px}.cloud-account{width:100%}.cloud-account #cloud-who{flex-basis:100%}}
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;font-size:16px}body{overflow-x:hidden}.cloud-dialog textarea{font:inherit;width:100%;min-height:76px;border:1px solid var(--line);border-radius:10px;padding:11px;resize:vertical}.cloud-dialog .secondary-link{border:0;background:transparent;color:var(--green);text-decoration:underline;font-size:15px;min-height:44px;padding:7px 0;text-align:left;display:block}.cloud-dialog .full{width:100%;margin:4px 0;padding:12px;min-height:46px;border:1px solid var(--line);border-radius:9px}.cloud-dialog .primary{background:var(--green);color:white}.cloud-dialog details{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.cloud-dialog summary{font-size:15px;font-weight:650;cursor:pointer}.cloud-dialog p{font-size:15px}.cloud-dialog input{font-size:16px;margin-bottom:13px}.cloud-dialog label{font-weight:600;display:block}.cloud-dialog{max-height:85dvh;overflow:auto}.cloud-account button{min-height:44px}
+@media(max-width:700px),(display-mode:standalone) and (max-width:900px){
+.shell{width:100%;max-width:100%;padding:0 max(12px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}.top{padding:calc(12px + env(safe-area-inset-top)) 1px 12px;gap:8px}.brand{font-size:17px;gap:7px}.brand-mark{width:33px;height:33px;flex-shrink:0}.save{font-size:12px;line-height:1.25;text-align:right;max-width:130px}.hero{padding:19px 2px 15px;gap:0}.hero h1{font-size:39px;line-height:1.04}.hero p{font-size:16px;line-height:1.4;margin-top:7px}.hero .date{display:none}.cloud{padding:12px;gap:10px;margin-bottom:12px;border-radius:14px}.cloud-info{min-width:0;flex-basis:100%}.cloud-info strong{font-size:16px}.cloud-info p{font-size:14px;line-height:1.4}.cloud button{font-size:15px;min-height:44px;padding:9px 12px}.cloud-account{gap:6px;width:100%;display:grid;grid-template-columns:1fr 1fr}.cloud-account #cloud-who{grid-column:1/-1;font-size:14px}.cloud #cloud-login{width:100%}.summary{padding:14px;gap:12px;border-radius:16px;grid-template-columns:1fr 1fr}.summary .overall{padding-bottom:12px}.summary-label{font-size:15px;line-height:1.25}.metric strong,.percentage{font-size:32px}.workspace{display:block;margin-top:18px}.sidebar{position:static;margin-bottom:14px}.side-heading{font-size:16px;margin:0 0 9px 2px}.side-note{display:none}.nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:5px;padding:7px;border-radius:14px}.nav button{width:100%;min-width:0;white-space:normal;font-size:15px;line-height:1.2;padding:9px 7px;gap:7px;min-height:48px;flex-wrap:nowrap}.nav button:first-child{grid-column:1/-1}.nav .emoji{font-size:19px;width:25px;flex:0 0 25px}.nav button>span:nth-child(2){flex:1;min-width:0}.nav .count{display:inline;font-size:12px;flex-shrink:0;margin-left:0}.tools{gap:8px;margin-bottom:12px}.search{font-size:17px;min-height:48px;padding:12px}.filter{width:100%}.filter button{font-size:16px;min-height:44px;padding:8px 5px}.rooms,.wide{grid-template-columns:minmax(0,1fr);gap:12px}.room{border-radius:15px;min-width:0}.room-head{padding:13px}.room-title{gap:9px}.room-icon{width:39px;height:39px;font-size:22px}.room h2{font-size:24px;line-height:1.2}.room .sub{font-size:14px}.item{padding:7px 6px 7px 12px;gap:4px;min-height:58px}.item label{font-size:17px;gap:11px;line-height:1.35;min-height:44px}.item input{height:24px;width:24px;border-radius:7px}.item input:checked:after{font-size:17px}.actions{gap:0;flex-shrink:0;align-items:center}.action{font-size:23px;width:40px;min-width:40px;height:44px}.add{padding:12px;gap:8px}.add input{font-size:17px;min-height:48px;padding:10px}.add button{height:48px;width:48px;font-size:25px}.footer{font-size:14px;padding-top:17px}.footer button{font-size:15px;min-height:44px}.toast{bottom:calc(20px + env(safe-area-inset-bottom));font-size:15px}.empty{font-size:16px}.dialog-actions button{font-size:16px;min-height:44px}dialog h2{font-size:25px}}
+@media(max-width:375px){.nav .count{display:none}.nav button{font-size:14px}.nav .emoji{width:20px;flex-basis:20px}.item label{font-size:16px}.action{width:36px;min-width:36px}.cloud-account button{font-size:14px}}
 </style>
 </head>
 <body>
 <div class="shell">
 <header class="top"><div class="brand"><span class="brand-mark" aria-hidden="true">⌂</span> Meu apê novo</div><div class="save" id="save"><b></b> Salvo neste dispositivo</div></header>
 <section class="hero"><div><h1>Meu apê novo<span style="color:#a88063">.</span></h1><p>Organize as compras e prepare cada cantinho da sua casa.</p></div><div class="date">Checklist da mudança</div></section>
-<section class="cloud" aria-label="Sincronização entre dispositivos"><div class="cloud-info"><strong>☁️ Sincronização na nuvem</strong><p id="cloud-status" role="status">Verificando conexão…</p></div><button type="button" id="cloud-login">Entrar com e-mail</button><div class="cloud-account" id="cloud-account" hidden><span id="cloud-who"></span><button type="button" id="cloud-now">Sincronizar agora</button><button type="button" id="cloud-out">Sair</button></div></section><section class="summary" aria-label="Resumo"><div class="overall"><div class="progress-head"><span class="summary-label">Progresso geral</span><strong class="percentage" id="pct">0%</strong></div><div class="track" role="progressbar" id="progress" aria-label="Progresso geral" aria-valuemin="0" aria-valuemax="100"><div class="fill" id="fill"></div></div></div><div class="metric"><strong id="completed">0</strong><span class="summary-label">Itens que já tenho</span></div><div class="metric pending"><strong id="pending">0</strong><span class="summary-label">Itens que faltam</span></div></section>
+<section class="cloud" aria-label="Sincronização entre dispositivos"><div class="cloud-info"><strong>☁️ Sincronização na nuvem</strong><p id="cloud-status" role="status">Verificando conexão…</p></div><button type="button" id="cloud-login">Entrar com e-mail</button><div class="cloud-account" id="cloud-account" hidden><span id="cloud-who"></span><button type="button" id="cloud-now">Sincronizar agora</button><button type="button" id="cloud-password">Criar / alterar senha</button><button type="button" id="cloud-recover">Recuperar dados locais</button><button type="button" id="cloud-out">Sair</button></div></section><section class="summary" aria-label="Resumo"><div class="overall"><div class="progress-head"><span class="summary-label">Progresso geral</span><strong class="percentage" id="pct">0%</strong></div><div class="track" role="progressbar" id="progress" aria-label="Progresso geral" aria-valuemin="0" aria-valuemax="100"><div class="fill" id="fill"></div></div></div><div class="metric"><strong id="completed">0</strong><span class="summary-label">Itens que já tenho</span></div><div class="metric pending"><strong id="pending">0</strong><span class="summary-label">Itens que faltam</span></div></section>
 <div class="workspace"><aside class="sidebar"><h2 class="side-heading">Cômodos e categorias</h2><nav class="nav" id="nav" aria-label="Categorias"></nav><div class="side-note">Marque o que já tem e adicione novas compras conforme precisar.</div></aside><main><div class="tools"><input id="search" class="search" type="search" placeholder="Buscar um item…" aria-label="Buscar item"><div class="filter" aria-label="Filtrar itens"><button data-filter="all" class="active">Todos</button><button data-filter="pending">Faltam</button><button data-filter="done">Já tenho</button></div></div><div id="rooms" class="rooms"></div></main></div>
 <footer class="footer">As alterações ficam salvas neste navegador. <button id="export">Exportar backup</button> · <button id="import">Importar backup</button><input id="file" type="file" accept=".json,application/json" hidden></footer>
 </div><div id="toast" class="toast" role="status"></div>
 <dialog id="edit-dialog"><form id="edit-form"><h2>Editar item</h2><label for="edit-name">Nome do item</label><input id="edit-name" required maxlength="150"><div class="dialog-actions"><button type="button" id="cancel-edit">Cancelar</button><button class="primary" type="submit">Salvar</button></div></form></dialog>
-<dialog id="cloud-dialog" class="cloud-dialog"><form id="cloud-form"><h2>Entre para sincronizar</h2><p>Use o mesmo e-mail em todos os dispositivos. Você receberá um link de acesso, sem precisar criar uma senha.</p><label for="cloud-email">E-mail</label><input id="cloud-email" type="email" autocomplete="email" placeholder="seu@email.com" required><p id="cloud-message" role="status"></p><div class="dialog-actions"><button type="button" id="cloud-close">Cancelar</button><button class="primary" id="cloud-send" type="submit">Enviar link de acesso</button></div></form></dialog><script>
+<dialog id="cloud-dialog" class="cloud-dialog"><form id="cloud-form"><h2>Entre para sincronizar</h2><p>Entre com e-mail e senha sem sair do app. Se ainda não tiver senha, use o acesso por e-mail abaixo.</p><label for="cloud-email">E-mail</label><input id="cloud-email" type="email" autocomplete="email" placeholder="seu@email.com" required><label for="cloud-pass">Senha</label><input id="cloud-pass" type="password" autocomplete="current-password" placeholder="Sua senha"><p id="cloud-message" role="status"></p><button class="primary full" type="submit" id="cloud-signin">Entrar</button><button type="button" class="secondary-link" id="cloud-close">Cancelar</button><details id="cloud-first"><summary>Primeiro acesso ou esqueci minha senha</summary><p>Envie um link para seu e-mail. No iPhone, pressione e segure o link, copie o endereço e cole-o aqui sem abri-lo no Safari.</p><button class="full" id="cloud-send" type="button">Enviar link de acesso</button><label for="cloud-link">Cole o link recebido</label><textarea id="cloud-link" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="https://…"></textarea><button class="primary full" id="cloud-verify" type="button">Confirmar acesso neste app</button><p>Se já estiver conectado no navegador, também poderá criar uma senha lá e usá-la aqui.</p></details></form></dialog><dialog id="password-dialog" class="cloud-dialog"><form id="password-form"><h2>Criar ou alterar senha</h2><p>Use esta senha com o mesmo e-mail para entrar direto no app do iPhone.</p><label for="new-password">Nova senha (mínimo de 12 caracteres)</label><input id="new-password" type="password" autocomplete="new-password" minlength="12" required><label for="confirm-password">Confirmar senha</label><input id="confirm-password" type="password" autocomplete="new-password" minlength="12" required><p id="password-message" role="status"></p><div class="dialog-actions"><button id="password-cancel" type="button">Cancelar</button><button class="primary" id="password-save" type="submit">Salvar senha</button></div></form></dialog><script>
 const initial=[
 ["Cozinha","🍳",["Escorredor de louças","Organizador de talheres para gaveta","Potes herméticos para mantimentos","Potes para guardar sobras de comida","Organizador de temperos","Lixeira com tampa","Porta-detergente e esponja","Panos de prato novos","Descanso de panela","Luvas térmicas","Jarra de água","Copos e taças","Abridor de latas e garrafas","Tábuas de corte"],[0,1,2,3,4,5,6,7,8,9,10,11,12,13]],
 ["Sala de estar e jantar","🛋️",["Cortinas","Tapete de pelo baixo e fácil de limpar","Almofadas e capas","Manta para sofá","Luminária de luz quente","Organizador de cabos da televisão","Jogos americanos","Porta-copos","Protetores de feltro para os pés dos móveis","Centro de mesa"],[4,7,8,9]],
@@ -64,7 +69,7 @@ function setFilter(v){filter=v;document.querySelectorAll("[data-filter]").forEac
 document.querySelectorAll("[data-filter]").forEach(b=>b.onclick=()=>{setFilter(b.dataset.filter);render()});
 document.getElementById("search").oninput=e=>{query=e.target.value;render()};
 document.getElementById("cancel-edit").onclick=()=>document.getElementById("edit-dialog").close();
-document.getElementById("edit-form").onsubmit=e=>{e.preventDefault();const name=document.getElementById("edit-name").value.trim();if(!name||!editing)return;editing.x.name=name;save();render();document.getElementById("edit-dialog").close();notify("Item atualizado")};
+document.getElementById("edit-form").onsubmit=e=>{e.preventDefault();const name=document.getElementById("edit-name").value.trim();if(!name||!editing)return;const item=data.find(r=>r.id===editing.r.id)?.items.find(x=>x.id===editing.x.id);if(!item){notify("Este item foi removido em outro dispositivo.");document.getElementById("edit-dialog").close();return}item.name=name;save();render();document.getElementById("edit-dialog").close();notify("Item atualizado")};
 document.getElementById("export").onclick=()=>{const a=el("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.download="meu-ape-checklist-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 document.getElementById("import").onclick=()=>document.getElementById("file").click();
 document.getElementById("file").onchange=async e=>{const file=e.target.files[0];if(!file)return;try{const next=JSON.parse(await file.text());if(!valid(next))throw Error();if(confirm("Substituir o checklist atual pelo backup?")){data=next;save();render();notify("Backup importado")}}catch(err){notify("Arquivo de backup inválido")}e.target.value=""};
@@ -79,7 +84,8 @@ const REDIRECT="https://barbaraalencard.github.io/meu-ape-novo/";
 const status=document.getElementById("cloud-status"), login=document.getElementById("cloud-login"), account=document.getElementById("cloud-account"), who=document.getElementById("cloud-who"), dialog=document.getElementById("cloud-dialog"), form=document.getElementById("cloud-form"), message=document.getElementById("cloud-message"), send=document.getElementById("cloud-send");
 let user=null,baseline=null,busy=false,queued=false,epoch=0,timer,initializing=true,storageOk=true;
 const copy=x=>JSON.parse(JSON.stringify(x));
-const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==="object"?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
+const same=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
 const cacheKey=id=>KEY+":account:"+id;
 const read=k=>{try{return JSON.parse(localStorage.getItem(k));}catch(e){return null}};
 const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));storageOk=true;return true}catch(e){storageOk=false;return false}};
@@ -96,11 +102,17 @@ function merge(base,local,remote){
    const before=b.get(id),left=l.get(id),right=rr.get(id);
    if(!before){if(left&&right)items.push({...right,...left});else if(left||right)items.push(copy(left||right));continue}
    if(!left)continue; // explicit local deletion
-   if(!right){if(left.name!==before.name||left.done!==before.done)items.push(copy(left));continue}
-   items.push({id,name:left.name!==before.name?left.name:right.name,done:left.done!==before.done?left.done:right.done});
+   if(!right){if(!same(left,before))items.push(copy(left));continue}
+   const item={...right};for(const k of new Set([...Object.keys(before),...Object.keys(left)])){if(!same(left[k],before[k])){if(left[k]===undefined)delete item[k];else item[k]=left[k]}}items.push(item);
   }
   return {...r,items};
  });
+}
+function renderRemote(){
+ const drafts=new Map([...document.querySelectorAll(".add input")].map(i=>[i.getAttribute("aria-label"),i.value]));
+ const active=document.activeElement?.getAttribute("aria-label");
+ render();
+ for(const i of document.querySelectorAll(".add input")){const key=i.getAttribute("aria-label");if(drafts.has(key))i.value=drafts.get(key);if(active===key)i.focus({preventScroll:true})}
 }
 const oldSave=save;
 save=()=>{if(!user){oldSave();return}cache();setStatus("Alterações aguardando sincronização");clearTimeout(timer);timer=setTimeout(sync,350)};
@@ -123,7 +135,7 @@ async function sync(){
    if(row&&!valid(cloud))throw new Error("Checklist na nuvem inválido");
    let next=row?merge(baseline||fresh(),local,cloud):local;
    if(row&&same(next,cloud)){
-    baseline=copy(cloud);if(!same(data,next)){data=next;render()}cache();setStatus("Sincronizado na nuvem ✓","ok");return true;
+    baseline=copy(cloud);if(!same(data,next)){data=next;renderRemote()}cache();setStatus("Sincronizado na nuvem ✓","ok");return true;
    }
    let result;
    if(row){
@@ -136,7 +148,7 @@ async function sync(){
    if(!result.data)continue;
    let saved=result.data.snapshot;
    const merged=merge(local,data,saved);
-   baseline=copy(saved);if(!same(data,merged)){data=merged;render()}cache();
+   baseline=copy(saved);if(!same(data,merged)){data=merged;renderRemote()}cache();
    if(clean()){setStatus("Sincronizado na nuvem ✓","ok");return true}
   }
   setStatus("Novas alterações aguardando sincronização","warn");queued=true;return false;
@@ -154,25 +166,51 @@ function applySession(session){
  initializing=false;epoch++;clearTimeout(timer);
  user=next;baseline=null;
  if(user){
-  const cached=read(cacheKey(user.id));data=valid(cached?.data)?cached.data:guest();
+  const cached=read(cacheKey(user.id));const localGuest=guest();if(!same(localGuest,fresh()))put(KEY+":pre-sync-backup",localGuest);data=valid(cached?.data)?cached.data:localGuest;
   baseline=valid(cached?.baseline)?cached.baseline:null;
-  login.hidden=true;account.hidden=false;who.textContent=user.email||"Conta conectada";cache();render();if(dialog.open)dialog.close();setStatus("Carregando checklist da nuvem…");setTimeout(sync,0);
+  login.hidden=true;account.hidden=false;who.textContent=user.email||"Conta conectada";cache();renderRemote();if(dialog.open)dialog.close();setStatus("Carregando checklist da nuvem…");setTimeout(sync,0);
  }else{
   data=guest();login.hidden=false;account.hidden=true;who.textContent="";render();document.getElementById("save").innerHTML="<b></b> Salvo neste dispositivo";setStatus("Entre com seu e-mail para sincronizar.");
  }
 }
 client.auth.onAuthStateChange((_event,session)=>{setTimeout(()=>applySession(session),0)});
 client.auth.getSession().then(({data:{session},error})=>{if(!error)applySession(session);else setStatus("Não foi possível verificar a sessão.","warn")}).catch(()=>setStatus("Não foi possível conectar à nuvem.","warn"));
-login.onclick=()=>{message.textContent="";dialog.showModal();document.getElementById("cloud-email").focus()};
+login.onclick=()=>{message.textContent="";document.getElementById("cloud-pass").value="";document.getElementById("cloud-link").value="";dialog.showModal();document.getElementById("cloud-email").focus()};
 document.getElementById("cloud-close").onclick=()=>dialog.close();
+const authEmail=()=>document.getElementById("cloud-email").value.trim();
+const authPassword=document.getElementById("cloud-pass"), signin=document.getElementById("cloud-signin"), linkBox=document.getElementById("cloud-link"), verify=document.getElementById("cloud-verify");
+function openPassword(){document.getElementById("password-form").reset();document.getElementById("password-message").textContent="";document.getElementById("password-dialog").showModal()}
 form.onsubmit=async e=>{
- e.preventDefault();const email=document.getElementById("cloud-email").value.trim();if(!email)return;
+ e.preventDefault();const email=authEmail(),password=authPassword.value;
+ if(!email||!password){message.textContent="Digite seu e-mail e senha, ou use o primeiro acesso abaixo.";return}
+ signin.disabled=true;message.textContent="Entrando…";
+ try{const {data:auth,error}=await client.auth.signInWithPassword({email,password});if(error)throw error;authPassword.value="";applySession(auth.session);if(dialog.open)dialog.close()}
+ catch(e){message.textContent="Não foi possível entrar. Confira o e-mail e a senha. Se ainda não criou uma senha, use o primeiro acesso."}finally{signin.disabled=false}
+};
+send.onclick=async()=>{
+ const email=authEmail();if(!email||!document.getElementById("cloud-email").checkValidity()){message.textContent="Preencha seu e-mail antes de solicitar o link.";document.getElementById("cloud-email").focus();return}
  send.disabled=true;message.textContent="Enviando link…";
- try{
-  const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:REDIRECT,shouldCreateUser:true}});
-  if(error)throw error;
-  message.textContent="Link enviado! Abra seu e-mail e toque no link para entrar. Se não encontrar, confira o spam.";
- }catch(e){message.textContent="Não foi possível enviar o link. Confira o endereço e tente novamente em alguns minutos."}finally{send.disabled=false}
+ try{const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:REDIRECT,shouldCreateUser:true}});if(error)throw error;message.textContent="Link enviado. Copie o endereço do link no e-mail sem abrir e cole no campo abaixo."}catch(e){message.textContent="Não foi possível enviar o link. Confira seu e-mail e tente novamente em alguns minutos."}finally{send.disabled=false}
+};
+verify.onclick=async()=>{
+ let url;try{url=new URL(linkBox.value.trim());if(url.origin!==new URL(SB_URL).origin||url.pathname!=="/auth/v1/verify"||!url.searchParams.get("token")||!["magiclink","signup","email"].includes(url.searchParams.get("type")))throw Error("invalid")}catch(e){message.textContent="Cole o link original enviado por e-mail, sem abri-lo. Se o link estiver incorreto ou expirado, solicite outro.";return}
+ verify.disabled=true;message.textContent="Confirmando acesso…";
+ try{const {data:auth,error}=await client.auth.verifyOtp({token_hash:url.searchParams.get("token"),type:url.searchParams.get("type")});if(error||!auth.session)throw error||Error();linkBox.value="";applySession(auth.session);if(dialog.open)dialog.close();openPassword()}
+ catch(e){message.textContent="Link inválido ou expirado. Solicite outro e não o abra no navegador."}finally{verify.disabled=false}
+};
+document.getElementById("cloud-password").onclick=openPassword;
+document.getElementById("password-cancel").onclick=()=>{document.getElementById("password-form").reset();document.getElementById("password-dialog").close()};
+document.getElementById("password-form").onsubmit=async e=>{
+ e.preventDefault();if(!user)return;const p=document.getElementById("new-password"),confirmP=document.getElementById("confirm-password"),msg=document.getElementById("password-message"),btn=document.getElementById("password-save");
+ if(p.value!==confirmP.value){msg.textContent="As senhas não coincidem.";return}
+ btn.disabled=true;msg.textContent="Salvando senha…";
+ try{const {error}=await client.auth.updateUser({password:p.value});if(error)throw error;e.target.reset();document.getElementById("password-dialog").close();notify("Senha criada. Use seu e-mail e senha em outros dispositivos.")}
+ catch(e){msg.textContent="Não foi possível salvar a senha. Se a sessão for antiga, entre novamente usando um link recente."}finally{btn.disabled=false}
+};
+document.getElementById("cloud-recover").onclick=()=>{
+ if(!user)return;const old=read(KEY+":pre-sync-backup"),local=valid(old)?old:guest();if(same(local,fresh())){notify("Nenhuma alteração local anterior foi encontrada neste dispositivo.");return}
+ if(!confirm("Mesclar as alterações locais disponíveis com o checklist da nuvem? Os itens da nuvem serão preservados; alterações locais diferentes serão recuperadas."))return;
+ put(KEY+":before-recovery",copy(data));const original=fresh();const localSafe=local.map((r,i)=>({...r,items:[...r.items,...original[i].items.filter(x=>!r.items.some(y=>y.id===x.id))]}));data=merge(original,localSafe,data);save();renderRemote();notify("Dados locais mesclados. Aguarde a sincronização.");
 };
 document.getElementById("cloud-now").onclick=()=>sync();
 document.getElementById("cloud-out").onclick=async()=>{
@@ -186,7 +224,7 @@ document.getElementById("cloud-out").onclick=async()=>{
 };
 window.addEventListener("online",()=>sync());window.addEventListener("focus",()=>{if(user)sync()});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&user)sync()});
-window.addEventListener("storage",event=>{if(user&&event.key===cacheKey(user.id)&&event.newValue){let rec=read(event.key);if(valid(rec?.data)&&valid(rec?.baseline)&&clean()){data=rec.data;baseline=rec.baseline;render();setTimeout(sync,100)}}});
+window.addEventListener("storage",event=>{if(user&&event.key===cacheKey(user.id)&&event.newValue){let rec=read(event.key);if(valid(rec?.data)&&valid(rec?.baseline)&&clean()){data=rec.data;baseline=rec.baseline;renderRemote();setTimeout(sync,100)}}});
 setInterval(()=>{if(user&&!document.hidden)sync()},15000);
 })();
 
