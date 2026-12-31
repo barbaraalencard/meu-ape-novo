@@ -1,0 +1,11 @@
+{
+  "id": "/meu-ape-novo/",
+  "name": "Meu apê novo",
+  "short_name": "Meu apê",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f6f0",
+  "theme_color": "#f8f6f0"
+}
